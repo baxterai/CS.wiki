@@ -1,7 +1,7 @@
 Usage Instructions
 =================================
 
-* Install all necessary [Dependencies] for OpenCS
+* Install all necessary [[Dependencies]] for OpenCS
 * Download and extract the OpenCS binary for your platform (Linux / Windows) (or alternatively, download the OpenCS source and compile your own executable)
 * Place all ASCII files from the OpenCS "visualisation dependencies" folder (including the OpenCS rules.xml file if existent) in your working folder (e.g. folder containing OpenCS.exe)
 * Execute the program based upon the command line requirements
