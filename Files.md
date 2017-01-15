@@ -6,13 +6,13 @@ Licensing
 
 This source code for OpenCS has been released by BAI (http://www.baxterai.com) under the GNU Affero General Public License v3. The use of intermediary programs or interfaces including file i/o is considered remote network interaction. This does not imply such arrangements do not constitute derivative works.
 
-See the [License] wiki page for further information on OpenCS licensing including the Contributor License Agreement.
+See the [[License]] wiki page for further information on OpenCS licensing including the Contributor License Agreement.
 
 
 Dependencies
 ---------
 
-OpenCS requires a number of dependencies, and their installation instructions are provided on the [Dependencies] wiki page. Optional dependencies for OpenCS are listed below;
+OpenCS requires a number of dependencies, and their installation instructions are provided on the [[Dependencies]] wiki page. Optional dependencies for OpenCS are listed below;
 
 **Visualisation dependencies** (i.e for OpenGL / vector graphics rendering) can be found here;
 
@@ -66,6 +66,6 @@ Code Structure
 Examples
 ---------
 
-Examples of Usage for OpenCS can be found on the [Examples] wiki page. Example input can be found here;
+Examples of Usage for OpenCS can be found on the [[Examples]] wiki page. Example input can be found here;
 
 * [OpenCSexampleInput.zip](https://sourceforge.net/projects/opencs/files/examples/OpenCSexampleInput.zip) - OpenCS Examples
