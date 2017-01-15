@@ -34,19 +34,9 @@ Examples of Usage for OpenCS can be found on the [[Examples]] wiki page.
 Other Projects
 ---------
 
-* OpenGIA - [http://opengia.net](http://opengia.net)
-* OpenNLC - [http://opennlc.net](http://opennlc.net)
-* OpenATOR - [http://prdator.net](http://prdator.net)
-* OpenCS
-* OpenANN
-* OpenRT
-
-* [https://github.com/baxterai/openGIA](https://github.com/baxterai/openGIA)
-* [https://github.com/baxterai/openNLC](https://github.com/baxterai/openNLC)
-* [https://github.com/baxterai/openOR](https://github.com/baxterai/openOR)
-* [https://github.com/baxterai/openCS](https://github.com/baxterai/openCS)
-* [https://github.com/baxterai/openANN](https://github.com/baxterai/openANN)
-* [https://github.com/baxterai/openRT](https://github.com/baxterai/openRT)
-
-
-
+* OpenGIA - [https://github.com/baxterai/openGIA](https://github.com/baxterai/openGIA) - [http://opengia.net](http://opengia.net)
+* OpenNLC - [https://github.com/baxterai/openNLC](https://github.com/baxterai/openNLC) - [http://opennlc.net](http://opennlc.net)
+* OpenATOR - [https://github.com/baxterai/openOR](https://github.com/baxterai/openOR) - [http://prdator.net](http://prdator.net)
+* OpenCS - [https://github.com/baxterai/openCS](https://github.com/baxterai/openCS)
+* OpenANN - [https://github.com/baxterai/openANN](https://github.com/baxterai/openANN)
+* OpenRT - [https://github.com/baxterai/openRT](https://github.com/baxterai/openRT)
