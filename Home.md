@@ -1,7 +1,7 @@
 OpenCS
 ==========
 
-OpenCS is an implementation of BAI's Code Structure Viewer paradigm.
+OpenCS is a basic Code Structure Viewer (for C). It is an implementation of BAI's Code Structure Viewer paradigm.
 
 Welcome to the OpenCS wiki.
 
