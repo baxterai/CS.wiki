@@ -128,13 +128,13 @@ Freeglut may be downloaded via;
 OpenCS Compilation
 =================================
 
-Compile CS.exe
+Compile OpenCS.exe
 
 	(Linux Only)
 	open SHAREDglobalDefs.h,
 		ensure #define LINUX is added
 		ensure only #define COMPILE_CS is uncommented
-	copy makefile.CS makefile
+	copy makefile.OpenCS makefile
 	./clear.bat (rm *.o)
 	make
 
