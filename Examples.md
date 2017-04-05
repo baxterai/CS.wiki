@@ -15,7 +15,7 @@ The OpenCS "examples" archive contains prominent examples of OpenCS usage (along
 
 e.g.
 
-./OpenCS.exe -file OLC.c -function main -enablefunctions -oldr codeStructureNet.ldr -osvg codeStructureNet.svg -oppm codeStructureNet.ppm
+	./OpenCS.exe -file OLC.c -function main -enablefunctions -oldr codeStructureNet.ldr -osvg codeStructureNet.svg -oppm codeStructureNet.ppm
 
 Formal Usage 
 =================================
