@@ -44,23 +44,8 @@ Project files do not include source (which should be downloaded separately and e
 
 Documentation
 ---------
-Source documentation has been automatically generated using OpenCS (Code Structure Viewer), and is also available in HTML/SVG form (http://opencs.sourceforge.net/documentation)
 
 * [CSSoftwareDocumentation-27July2015aDRAFT.pdf](https://sourceforge.net/projects/opencs/files/documentation/CSSoftwareDocumentation-27July2015aDRAFT.pdf) - CS Software Documentation DRAFT (27 July 2015)
-* [OpenCSsourceAutoDocumentationBasicList-03October2016-html.zip](https://sourceforge.net/projects/opencs/files/documentation/OpenCSsourceAutoDocumentationBasicList-03October2016-html.zip) - OpenCS documentation - Basic Function Content (03 October 2016)
-* [OpenCSsourceAutoDocumentationDetailedList-03October2016-html.zip](https://sourceforge.net/projects/opencs/files/documentation/OpenCSsourceAutoDocumentationDetailedList-03October2016-html.zip) - OpenCS documentation - Detailed Function Content (03 October 2016)
-* [OpenCSsourceAutoDocumentationBasicClassList-03October2016-html.zip](https://sourceforge.net/projects/opencs/files/documentation/OpenCSsourceAutoDocumentationBasicClassList-03October2016-html.zip) - OpenCS documentation - Basic Class Content (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/opencs/files/documentation/README.txt) - Copyright information
-
-
-Code Structure
----------
-
-* [OpenCS-03October2016-codeStructure.svg.zip](https://sourceforge.net/projects/opencs/files/codeStructure/OpenCS-03October2016-codeStructure.svg.zip) - OpenCS Code Structure (03 October 2016)
-* [OpenCS-03October2016-codeStructure.pdf](https://sourceforge.net/projects/opencs/files/codeStructure/OpenCS-03October2016-codeStructure.pdf) - OpenCS Code Structure (03 October 2016)
-* [OpenCS-03October2016-codeStructure-withFunctions.svg.zip](https://sourceforge.net/projects/opencs/files/codeStructure/OpenCS-03October2016-codeStructure-withFunctions.svg.zip) - OpenCS Code Structure - with Functions (03 October 2016)
-* [OpenCS-03October2016-codeStructure-withFunctions.pdf](https://sourceforge.net/projects/opencs/files/codeStructure/OpenCS-03October2016-codeStructure-withFunctions.pdf) - OpenCS Code Structure - with Functions (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/opencs/files/codeStructure/README.txt) - Copyright information
 
 
 Examples
