@@ -32,25 +32,28 @@ Formal Usage
 	-file [string]          : top level source file name (eg, main.c) [compulsory]
 	-function [string]      : top level function name referenced within file {recommended: not defined in file, declared within include h file} (eg, x for int x()) [compulsory]
 	-notshow                : do not display output in opengl
-	-width [int]            : raster graphics width in pixels (def: 640)
-	-height [int]           : raster graphics height in pixels (def: 480)
+	-width [int]            : raster graphics width in pixels (def: 1600)
+	-height [int]           : raster graphics height in pixels (def: 1000)
 	-enablefunctions        : output function connectivity on top of file connectivity
 	-disablefileconnections : disable output of file connections
 	-mode [int]             : mode (1: execution flow, 2: data flow, 3: filter code based upon preprocessor definitions) (def: 1)
 	-trace                  : trace a function's usage upwards
 	-tracefunction [string] : bottom level function name to trace upwards (eg, y for int y())
-	-html [string]          : generate html documentation (user must specify tracefunction, else will document all functions)
+	-html                   : generate html documentation (user must specify tracefunction, else will document all functions)
 	#ifdef CS_GENERATE_CPP_CLASSES
-	-generateoo             : generate object oriented C++ code (must specify tempfolder else input files will be overwritten)
+	-generateoo             : generate object oriented C++ code (must specify outputfolder else input files will be overwritten)
+	#endif
+	#ifdef CS_GENERATE_CONST_FUNCTION_ARGUMENTS
+	-generateconst          : generate const function arguments code (must specify outputfolder else input files will be overwritten)"
 	#endif
 
-	-inputfolder [string] : working directory name for input files (def: same as exe)
+	-inputfolder [string]   : input directory name for input files (def: same as exe)
 	-exefolder [string]     : exe directory name for executables; OpenCS.exe (def: same as exe)
-	-outputfolder [string]    : temp directory name for temporary and output files (def: same as exe)
+	-outputfolder [string]  : output directory name for temporary and output files (def: same as exe)
 
 	-version                : print version
 
-	The program generates vector graphics based upon code structure of a given function in the C source directory.
+	The program generates vector graphics based upon code structure of a given function in the C/C++ source directory.
 
 Limitations
 =================================
