@@ -44,9 +44,9 @@ Formal Usage
 	-generateoo             : generate object oriented C++ code (must specify tempfolder else input files will be overwritten)
 	#endif
 
-	-workingfolder [string] : working directory name for input files (def: same as exe)
+	-inputfolder [string] : working directory name for input files (def: same as exe)
 	-exefolder [string]     : exe directory name for executables; OpenCS.exe (def: same as exe)
-	-tempfolder [string]    : temp directory name for temporary and output files (def: same as exe)
+	-outputfolder [string]    : temp directory name for temporary and output files (def: same as exe)
 
 	-version                : print version
 
