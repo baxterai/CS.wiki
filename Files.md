@@ -18,7 +18,7 @@ OpenCS requires a number of dependencies, and their installation instructions ar
 
 * [OpenCSvisualisationDependencies.zip](https://sourceforge.net/projects/opencs/files/dependencies/OpenCSvisualisationDependencies.zip) - OpenCS visualisation dependencies
 
-Visualisation dependency files should be placed in the OpenCS temp folder, and referenced via the parameter -tempfolder (def: same as OpenCS exe folder). For example, "/home/systemusername/source/temp").
+Visualisation dependency files should be placed in the OpenCS output folder, and referenced via the parameter -outputfolder (def: same as OpenCS exe folder). For example, "/home/systemusername/source/temp").
 
 
 Source
