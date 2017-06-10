@@ -3,7 +3,8 @@ Usage Instructions
 
 * Install all necessary [[Dependencies]] for OpenCS
 * Download the OpenCS source and compile your own executable
-* Place all ASCII files from the OpenCS "visualisation dependencies" folder (including the CSrules.xml file) in your input folder (e.g. folder containing OpenCS.exe)
+* Place all the input files (including the CSrules.xml file) in your input folder (e.g. folder containing OpenCS.exe)
+* Place all files from the OpenCS "visualisation dependencies" folder in your output folder (e.g. folder containing OpenCS.exe)
 * Execute the program based upon the command line requirements
 
 Usage Example(s)
