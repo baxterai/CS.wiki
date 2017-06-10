@@ -28,18 +28,12 @@ Source includes Linux makefiles, but for Windows compilation, see 'Microsoft Vis
 * [https://github.com/baxterai/OpenCS](https://github.com/baxterai/OpenCS)
 * [LICENSE.txt](https://github.com/baxterai/OpenCS/tree/master/CS/LICENSE.txt) - GNU Affero General Public License (version 3)
 
-Binaries
----------
-Linux use may require recompilation for internal dependencies. Windows binary may require [Microsoft Visual C++ 2010 Redistributable Package (x86)](http://www.microsoft.com/en-au/download/details.aspx?id=5555). Binaries require [CSrules.xml](https://sourceforge.net/projects/opencs/files/release-30July2012/OpenCS-03October2016a-source.zip) from the corresponding source release to be placed in the working folder (e.g. folder containing OpenCS.exe).
-
-* [OpenCS-03October2016a-binary-linux-x86_64.zip](https://sourceforge.net/projects/opencs/files/release-30July2012/OpenCS-03October2016a-binary-linux-x86_64.zip) - OpenCS Linux binary - x86_64 (03 October 2016)
-* [OpenCS-03October2016a-binary-windows-32bit.zip](https://sourceforge.net/projects/opencs/files/release-30July2012/OpenCS-03October2016a-binary-windows-32bit.zip) - OpenCS Windows binary - 32bit (03 October 2016)
 
 Microsoft Visual C++ Project Files
 ---------
-Project files do not include source (which should be downloaded separately and extracted side by side with the project).
+Project files do not include source (which should be downloaded separately and extracted side by side with the project). Binaries require CSrules.xml from the corresponding source release to be placed in the input folder (e.g. folder containing OpenCS.exe).
 
-* [OpenCS-03October2016-VC++2010Project.zip](https://sourceforge.net/projects/opencs/files/release-30July2012/OpenCS-03October2016-VC++2010Project.zip) - OpenCS VC++ 2010 Project (03 October 2016)
+* [OpenCS-19May2017-VC++2010Project.zip](https://sourceforge.net/projects/opencs/files/IDE/OpenCS-19May2017-VC++2010Project.zip) - OpenCS VC++ 2010 Project (19 May 2017)
 
 
 Documentation
