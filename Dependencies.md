@@ -3,7 +3,10 @@ Dependencies Introduction
 
 The source for OpenCS is written in ISO C++, some of which may require ISO/IEC 14882:2011 (C++11).
 
-OpenCS requires the following software to be pre-installed (for OpenGL rendering);
+OpenCS requires the following software listed below to be pre-installed (for OpenGL rendering).
+
+For the installation of optional dependencies please see the [[Files]] wiki page.
+
 
 OpenCS Execution Dependencies Installation
 =================================
