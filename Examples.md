@@ -32,7 +32,7 @@ Formal Usage
 	-oall [string]          : code structure display .svg/.ldr/.ppm default generic output filename (def: codeStructureNet)
 	-file [string]          : top level source file name (eg, main.c) [compulsory]
 	-function [string]      : top level function name referenced within file {recommended: not defined in file, declared within include h file} (eg, x for int x()) [compulsory]
-	-notshow                : do not display output in opengl
+	-show                   : display output in opengl
 	-width [int]            : raster graphics width in pixels (def: 1600)
 	-height [int]           : raster graphics height in pixels (def: 1000)
 	-enablefunctions        : output function connectivity on top of file connectivity
